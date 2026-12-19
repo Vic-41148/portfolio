@@ -111,10 +111,8 @@ export function Hero() {
               transition={{ duration: 0.6, delay: 0.45, ease: EASE }}
               className="text-lg sm:text-xl text-text-secondary leading-relaxed"
             >
-              Most &ldquo;AI engineers&rdquo; wire up someone else&apos;s API and call it done.
-              I write the model, run it on the device in front of you &mdash;
-              computer vision in your browser, no server in the loop. Came up
-              through C++ and systems. Going all-in on computer vision.
+              ML engineer building and securing LLM systems. I write the
+              model, attack it, and measure whether the defense actually holds.
             </motion.p>
 
             <motion.div

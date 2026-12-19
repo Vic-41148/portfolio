@@ -28,11 +28,11 @@ const monoFont = Space_Mono({
 
 export const metadata: Metadata = {
   title: {
-    default: "Aditya Shibu — ML & Systems Engineer",
+    default: "Aditya Shibu — ML Engineer Building and Securing LLM Systems",
     template: "%s — Aditya Shibu",
   },
   description:
-    "ML & Systems Engineer. I write models that run on-device — computer vision in your browser, no server required. Came up through C++ and systems, going all-in on CV.",
+    "ML engineer building and securing LLM systems.",
   metadataBase: new URL(SITE_URL),
   openGraph: {
     type: "website",
@@ -63,9 +63,8 @@ const structuredData = {
       name: "Aditya Shibu",
       url: SITE_URL,
       image: `${SITE_URL}/images/me/headshot.webp`,
-      jobTitle: "ML & Systems Engineer",
-      description:
-        "ML and systems engineer building on-device computer vision — models that run in the browser, at the edge, without a server.",
+      jobTitle: "ML Engineer",
+      description: "ML engineer building and securing LLM systems.",
       knowsAbout: [
         "Machine Learning",
         "Computer Vision",
