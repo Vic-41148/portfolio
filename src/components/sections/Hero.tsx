@@ -5,6 +5,7 @@ import { motion, useScroll, useTransform } from "motion/react";
 import { ArrowDown } from "lucide-react";
 import Link from "next/link";
 import { cn } from "@/lib/utils";
+import { CONTACT_EMAIL } from "@/lib/constants";
 import { Typewriter } from "@/components/Typewriter";
 
 const EASE = [0.16, 1, 0.3, 1] as const;
@@ -135,6 +136,21 @@ export function Hero() {
                 Try the demo
               </Link>
             </motion.div>
+
+            <motion.p
+              initial={{ opacity: 0, y: 16 }}
+              animate={{ opacity: 1, y: 0 }}
+              transition={{ duration: 0.6, delay: 0.7, ease: EASE }}
+              className="mt-6 font-mono text-sm text-text-muted"
+            >
+              Open to: paid ML/AI internship, Jan–Jun 2027 &middot;{" "}
+              <a
+                href={`mailto:${CONTACT_EMAIL}`}
+                className="text-accent hover:underline underline-offset-4 focus-ring"
+              >
+                {CONTACT_EMAIL}
+              </a>
+            </motion.p>
           </div>
 
           <motion.p
